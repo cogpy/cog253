@@ -129,3 +129,6 @@ python3 test_enhanced_atomese.py
 ```bash
 python3 demo_enhanced_atomese.py
 ```
+## Multi-Order Pattern Integration
+
+This repository (253) is part of a multi-order pattern integration governed by the A000081 sequence, alongside a81, s286, and s719. It provides the qualitative pattern content that fills the quantitative structural modes enumerated by the sequence.
