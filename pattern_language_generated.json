@@ -401,9 +401,7 @@
             45,
             46,
             47,
-            48,
-            49,
-            50
+            48
           ],
           "emergent_phenomena": "Integration of work into the fabric of community life rather than segregated industrial zones"
         },
@@ -413,6 +411,8 @@
           "description": "Sequence 10 focuses on local road and path network",
           "category": "Towns",
           "patterns": [
+            49,
+            50,
             51,
             52,
             53,
@@ -435,7 +435,9 @@
             61,
             62,
             63,
-            64
+            64,
+            65,
+            66
           ],
           "emergent_phenomena": "Public spaces that provide access to nature and opportunities for recreation and gathering"
         },
@@ -445,13 +447,14 @@
           "description": "Sequence 12 focuses on local common land",
           "category": "Towns",
           "patterns": [
-            65,
-            66,
             67,
             68,
             69,
             70,
-            71
+            71,
+            72,
+            73,
+            74
           ],
           "emergent_phenomena": "Common lands that strengthen community bonds and provide shared resources"
         },
@@ -461,13 +464,11 @@
           "description": "Sequence 13 focuses on transformation of the family",
           "category": "Towns",
           "patterns": [
-            72,
-            73,
-            74,
             75,
             76,
             77,
-            78
+            78,
+            79
           ],
           "emergent_phenomena": "Family structures that support child development and intergenerational connection"
         },
@@ -477,17 +478,13 @@
           "description": "Sequence 14 focuses on transformation of work and learning",
           "category": "Towns",
           "patterns": [
-            79,
             80,
             81,
             82,
             83,
             84,
             85,
-            86,
-            87,
-            88,
-            89
+            86
           ],
           "emergent_phenomena": "Learning and work environments that are integrated into community life"
         },
@@ -497,6 +494,9 @@
           "description": "Sequence 15 focuses on transformation of local shops and gathering places",
           "category": "Towns",
           "patterns": [
+            87,
+            88,
+            89,
             90,
             91,
             92,
@@ -545,8 +545,7 @@
             106,
             107,
             108,
-            109,
-            110
+            109
           ],
           "emergent_phenomena": "Individual buildings positioned to take advantage of site conditions and create good outdoor spaces"
         },
@@ -556,6 +555,7 @@
           "description": "Sequence 18 focuses on entrances, gardens, courtyards, roofs and terraces",
           "category": "Buildings",
           "patterns": [
+            110,
             111,
             112,
             113,
@@ -563,8 +563,7 @@
             115,
             116,
             117,
-            118,
-            119
+            118
           ],
           "emergent_phenomena": "Transitions between inside and outside that extend the usable space and connect building to site"
         },
@@ -574,18 +573,14 @@
           "description": "Sequence 19 focuses on paths and squares",
           "category": "Buildings",
           "patterns": [
+            119,
             120,
             121,
             122,
             123,
             124,
             125,
-            126,
-            127,
-            128,
-            129,
-            130,
-            131
+            126
           ],
           "emergent_phenomena": "Pedestrian circulation that creates opportunities for encounter and makes spaces feel alive"
         },
@@ -595,17 +590,15 @@
           "description": "Sequence 20 focuses on gradients and connection of space",
           "category": "Buildings",
           "patterns": [
+            127,
+            128,
+            129,
+            130,
+            131,
             132,
             133,
             134,
-            135,
-            136,
-            137,
-            138,
-            139,
-            140,
-            141,
-            142
+            135
           ],
           "emergent_phenomena": "Spatial sequences that create privacy gradients and support different types of activities"
         },
@@ -615,15 +608,16 @@
           "description": "Sequence 21 focuses on the most important areas and rooms (in a house)",
           "category": "Buildings",
           "patterns": [
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
             143,
             144,
-            145,
-            146,
-            147,
-            148,
-            149,
-            150,
-            151
+            145
           ],
           "emergent_phenomena": "Houses with clearly defined main areas that support family life and privacy"
         },
@@ -633,16 +627,13 @@
           "description": "Sequence 22 focuses on the most important areas and rooms (in offices, workshops and public buildings)",
           "category": "Buildings",
           "patterns": [
-            152,
-            153,
-            154,
-            155,
-            156,
-            157,
-            158,
-            159,
-            160,
-            161
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152
           ],
           "emergent_phenomena": "Work buildings with spaces that support both individual work and group collaboration"
         },
@@ -652,16 +643,12 @@
           "description": "Sequence 23 focuses on outbuildings and access to the street and gardens",
           "category": "Buildings",
           "patterns": [
-            162,
-            163,
-            164,
-            165,
-            166,
-            167,
-            168,
-            169,
-            170,
-            171
+            153,
+            154,
+            155,
+            156,
+            157,
+            158
           ],
           "emergent_phenomena": "Support buildings and connections that complete the building complex"
         },
@@ -671,17 +658,16 @@
           "description": "Sequence 24 focuses on knit the inside of the building to the outside",
           "category": "Buildings",
           "patterns": [
-            172,
-            173,
-            174,
-            175,
-            176,
-            177,
-            178,
-            179,
-            180,
-            181,
-            182
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168
           ],
           "emergent_phenomena": "Buildings that open to and engage with their surroundings rather than turning inward"
         },
@@ -691,13 +677,16 @@
           "description": "Sequence 25 focuses on arrange the gardens, and the places in the gardens",
           "category": "Buildings",
           "patterns": [
-            183,
-            184,
-            185,
-            186,
-            187,
-            188,
-            189
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178
           ],
           "emergent_phenomena": "Gardens that extend the life of the building and provide connection to nature"
         },
@@ -707,13 +696,17 @@
           "description": "Sequence 26 focuses on inside, attach necessary minor rooms and alcoves",
           "category": "Buildings",
           "patterns": [
-            190,
-            191,
-            192,
-            193,
-            194,
-            195,
-            196
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189
           ],
           "emergent_phenomena": "Secondary spaces that support the main activities without overwhelming them"
         },
@@ -1011,9 +1004,7 @@
         45,
         46,
         47,
-        48,
-        49,
-        50
+        48
       ],
       "emergent_phenomena": "Integration of work into the fabric of community life rather than segregated industrial zones"
     },
@@ -1023,6 +1014,8 @@
       "description": "Sequence 10 focuses on local road and path network",
       "category": "Towns",
       "patterns": [
+        49,
+        50,
         51,
         52,
         53,
@@ -1045,7 +1038,9 @@
         61,
         62,
         63,
-        64
+        64,
+        65,
+        66
       ],
       "emergent_phenomena": "Public spaces that provide access to nature and opportunities for recreation and gathering"
     },
@@ -1055,13 +1050,14 @@
       "description": "Sequence 12 focuses on local common land",
       "category": "Towns",
       "patterns": [
-        65,
-        66,
         67,
         68,
         69,
         70,
-        71
+        71,
+        72,
+        73,
+        74
       ],
       "emergent_phenomena": "Common lands that strengthen community bonds and provide shared resources"
     },
@@ -1071,13 +1067,11 @@
       "description": "Sequence 13 focuses on transformation of the family",
       "category": "Towns",
       "patterns": [
-        72,
-        73,
-        74,
         75,
         76,
         77,
-        78
+        78,
+        79
       ],
       "emergent_phenomena": "Family structures that support child development and intergenerational connection"
     },
@@ -1087,17 +1081,13 @@
       "description": "Sequence 14 focuses on transformation of work and learning",
       "category": "Towns",
       "patterns": [
-        79,
         80,
         81,
         82,
         83,
         84,
         85,
-        86,
-        87,
-        88,
-        89
+        86
       ],
       "emergent_phenomena": "Learning and work environments that are integrated into community life"
     },
@@ -1107,6 +1097,9 @@
       "description": "Sequence 15 focuses on transformation of local shops and gathering places",
       "category": "Towns",
       "patterns": [
+        87,
+        88,
+        89,
         90,
         91,
         92,
@@ -1144,8 +1137,7 @@
         106,
         107,
         108,
-        109,
-        110
+        109
       ],
       "emergent_phenomena": "Individual buildings positioned to take advantage of site conditions and create good outdoor spaces"
     },
@@ -1155,6 +1147,7 @@
       "description": "Sequence 18 focuses on entrances, gardens, courtyards, roofs and terraces",
       "category": "Buildings",
       "patterns": [
+        110,
         111,
         112,
         113,
@@ -1162,8 +1155,7 @@
         115,
         116,
         117,
-        118,
-        119
+        118
       ],
       "emergent_phenomena": "Transitions between inside and outside that extend the usable space and connect building to site"
     },
@@ -1173,18 +1165,14 @@
       "description": "Sequence 19 focuses on paths and squares",
       "category": "Buildings",
       "patterns": [
+        119,
         120,
         121,
         122,
         123,
         124,
         125,
-        126,
-        127,
-        128,
-        129,
-        130,
-        131
+        126
       ],
       "emergent_phenomena": "Pedestrian circulation that creates opportunities for encounter and makes spaces feel alive"
     },
@@ -1194,17 +1182,15 @@
       "description": "Sequence 20 focuses on gradients and connection of space",
       "category": "Buildings",
       "patterns": [
+        127,
+        128,
+        129,
+        130,
+        131,
         132,
         133,
         134,
-        135,
-        136,
-        137,
-        138,
-        139,
-        140,
-        141,
-        142
+        135
       ],
       "emergent_phenomena": "Spatial sequences that create privacy gradients and support different types of activities"
     },
@@ -1214,15 +1200,16 @@
       "description": "Sequence 21 focuses on the most important areas and rooms (in a house)",
       "category": "Buildings",
       "patterns": [
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
         143,
         144,
-        145,
-        146,
-        147,
-        148,
-        149,
-        150,
-        151
+        145
       ],
       "emergent_phenomena": "Houses with clearly defined main areas that support family life and privacy"
     },
@@ -1232,16 +1219,13 @@
       "description": "Sequence 22 focuses on the most important areas and rooms (in offices, workshops and public buildings)",
       "category": "Buildings",
       "patterns": [
-        152,
-        153,
-        154,
-        155,
-        156,
-        157,
-        158,
-        159,
-        160,
-        161
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152
       ],
       "emergent_phenomena": "Work buildings with spaces that support both individual work and group collaboration"
     },
@@ -1251,16 +1235,12 @@
       "description": "Sequence 23 focuses on outbuildings and access to the street and gardens",
       "category": "Buildings",
       "patterns": [
-        162,
-        163,
-        164,
-        165,
-        166,
-        167,
-        168,
-        169,
-        170,
-        171
+        153,
+        154,
+        155,
+        156,
+        157,
+        158
       ],
       "emergent_phenomena": "Support buildings and connections that complete the building complex"
     },
@@ -1270,17 +1250,16 @@
       "description": "Sequence 24 focuses on knit the inside of the building to the outside",
       "category": "Buildings",
       "patterns": [
-        172,
-        173,
-        174,
-        175,
-        176,
-        177,
-        178,
-        179,
-        180,
-        181,
-        182
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168
       ],
       "emergent_phenomena": "Buildings that open to and engage with their surroundings rather than turning inward"
     },
@@ -1290,13 +1269,16 @@
       "description": "Sequence 25 focuses on arrange the gardens, and the places in the gardens",
       "category": "Buildings",
       "patterns": [
-        183,
-        184,
-        185,
-        186,
-        187,
-        188,
-        189
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178
       ],
       "emergent_phenomena": "Gardens that extend the life of the building and provide connection to nature"
     },
@@ -1306,13 +1288,17 @@
       "description": "Sequence 26 focuses on inside, attach necessary minor rooms and alcoves",
       "category": "Buildings",
       "patterns": [
-        190,
-        191,
-        192,
-        193,
-        194,
-        195,
-        196
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189
       ],
       "emergent_phenomena": "Secondary spaces that support the main activities without overwhelming them"
     },

@@ -136,7 +136,7 @@ Total Links: ~1,700
   - EvaluationLinks: ~780 (property assertions)
   - InheritanceLinks: ~290 (category memberships)
   - ImplicationLinks: ~250 (pattern dependencies)
-  - MemberLinks: ~260 (sequence memberships)
+  - MemberLinks: 253 (sequence memberships)
   - ListLinks: ~120 (argument collections)
 
 

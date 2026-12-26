@@ -128,7 +128,6 @@ This schema was generated from the following source files in `markdown/apl/`:
 3. **Buildings.md** → Buildings category schema
 4. **Construction.md** → Construction category schema
 5. **aplbullets.md** → Pattern sequence headings and structure
-6. **aplsummary.md** → Pattern sequence descriptions and context
 
 ## Validation
 

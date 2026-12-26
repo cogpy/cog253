@@ -497,14 +497,6 @@
   (ConceptNode "Pattern-48")
   (ConceptNode "Sequence-9-Work")
 )
-(MemberLink
-  (ConceptNode "Pattern-49")
-  (ConceptNode "Sequence-9-Work")
-)
-(MemberLink
-  (ConceptNode "Pattern-50")
-  (ConceptNode "Sequence-9-Work")
-)
 
 
 ; Sequence 10: Local road and path network
@@ -539,6 +531,14 @@
   (ConceptNode "Category-Towns")
 )
 
+(MemberLink
+  (ConceptNode "Pattern-49")
+  (ConceptNode "Sequence-10-Local road and path network")
+)
+(MemberLink
+  (ConceptNode "Pattern-50")
+  (ConceptNode "Sequence-10-Local road and path network")
+)
 (MemberLink
   (ConceptNode "Pattern-51")
   (ConceptNode "Sequence-10-Local road and path network")
@@ -629,6 +629,14 @@
   (ConceptNode "Pattern-64")
   (ConceptNode "Sequence-11-Public open land")
 )
+(MemberLink
+  (ConceptNode "Pattern-65")
+  (ConceptNode "Sequence-11-Public open land")
+)
+(MemberLink
+  (ConceptNode "Pattern-66")
+  (ConceptNode "Sequence-11-Public open land")
+)
 
 
 ; Sequence 12: Local common land
@@ -664,14 +672,6 @@
 )
 
 (MemberLink
-  (ConceptNode "Pattern-65")
-  (ConceptNode "Sequence-12-Local common land")
-)
-(MemberLink
-  (ConceptNode "Pattern-66")
-  (ConceptNode "Sequence-12-Local common land")
-)
-(MemberLink
   (ConceptNode "Pattern-67")
   (ConceptNode "Sequence-12-Local common land")
 )
@@ -689,6 +689,18 @@
 )
 (MemberLink
   (ConceptNode "Pattern-71")
+  (ConceptNode "Sequence-12-Local common land")
+)
+(MemberLink
+  (ConceptNode "Pattern-72")
+  (ConceptNode "Sequence-12-Local common land")
+)
+(MemberLink
+  (ConceptNode "Pattern-73")
+  (ConceptNode "Sequence-12-Local common land")
+)
+(MemberLink
+  (ConceptNode "Pattern-74")
   (ConceptNode "Sequence-12-Local common land")
 )
 
@@ -726,18 +738,6 @@
 )
 
 (MemberLink
-  (ConceptNode "Pattern-72")
-  (ConceptNode "Sequence-13-Transformation of the family")
-)
-(MemberLink
-  (ConceptNode "Pattern-73")
-  (ConceptNode "Sequence-13-Transformation of the family")
-)
-(MemberLink
-  (ConceptNode "Pattern-74")
-  (ConceptNode "Sequence-13-Transformation of the family")
-)
-(MemberLink
   (ConceptNode "Pattern-75")
   (ConceptNode "Sequence-13-Transformation of the family")
 )
@@ -751,6 +751,10 @@
 )
 (MemberLink
   (ConceptNode "Pattern-78")
+  (ConceptNode "Sequence-13-Transformation of the family")
+)
+(MemberLink
+  (ConceptNode "Pattern-79")
   (ConceptNode "Sequence-13-Transformation of the family")
 )
 
@@ -788,10 +792,6 @@
 )
 
 (MemberLink
-  (ConceptNode "Pattern-79")
-  (ConceptNode "Sequence-14-Transformation of work and learning")
-)
-(MemberLink
   (ConceptNode "Pattern-80")
   (ConceptNode "Sequence-14-Transformation of work and learning")
 )
@@ -817,18 +817,6 @@
 )
 (MemberLink
   (ConceptNode "Pattern-86")
-  (ConceptNode "Sequence-14-Transformation of work and learning")
-)
-(MemberLink
-  (ConceptNode "Pattern-87")
-  (ConceptNode "Sequence-14-Transformation of work and learning")
-)
-(MemberLink
-  (ConceptNode "Pattern-88")
-  (ConceptNode "Sequence-14-Transformation of work and learning")
-)
-(MemberLink
-  (ConceptNode "Pattern-89")
   (ConceptNode "Sequence-14-Transformation of work and learning")
 )
 
@@ -865,6 +853,18 @@
   (ConceptNode "Category-Towns")
 )
 
+(MemberLink
+  (ConceptNode "Pattern-87")
+  (ConceptNode "Sequence-15-Transformation of local shops and gathering places")
+)
+(MemberLink
+  (ConceptNode "Pattern-88")
+  (ConceptNode "Sequence-15-Transformation of local shops and gathering places")
+)
+(MemberLink
+  (ConceptNode "Pattern-89")
+  (ConceptNode "Sequence-15-Transformation of local shops and gathering places")
+)
 (MemberLink
   (ConceptNode "Pattern-90")
   (ConceptNode "Sequence-15-Transformation of local shops and gathering places")
@@ -1013,10 +1013,6 @@
   (ConceptNode "Pattern-109")
   (ConceptNode "Sequence-17-The position of individual buildings")
 )
-(MemberLink
-  (ConceptNode "Pattern-110")
-  (ConceptNode "Sequence-17-The position of individual buildings")
-)
 
 
 ; Sequence 18: Entrances, gardens, courtyards, roofs and terraces
@@ -1052,6 +1048,10 @@
 )
 
 (MemberLink
+  (ConceptNode "Pattern-110")
+  (ConceptNode "Sequence-18-Entrances, gardens, courtyards, roofs and terraces")
+)
+(MemberLink
   (ConceptNode "Pattern-111")
   (ConceptNode "Sequence-18-Entrances, gardens, courtyards, roofs and terraces")
 )
@@ -1081,10 +1081,6 @@
 )
 (MemberLink
   (ConceptNode "Pattern-118")
-  (ConceptNode "Sequence-18-Entrances, gardens, courtyards, roofs and terraces")
-)
-(MemberLink
-  (ConceptNode "Pattern-119")
   (ConceptNode "Sequence-18-Entrances, gardens, courtyards, roofs and terraces")
 )
 
@@ -1122,6 +1118,10 @@
 )
 
 (MemberLink
+  (ConceptNode "Pattern-119")
+  (ConceptNode "Sequence-19-Paths and squares")
+)
+(MemberLink
   (ConceptNode "Pattern-120")
   (ConceptNode "Sequence-19-Paths and squares")
 )
@@ -1147,26 +1147,6 @@
 )
 (MemberLink
   (ConceptNode "Pattern-126")
-  (ConceptNode "Sequence-19-Paths and squares")
-)
-(MemberLink
-  (ConceptNode "Pattern-127")
-  (ConceptNode "Sequence-19-Paths and squares")
-)
-(MemberLink
-  (ConceptNode "Pattern-128")
-  (ConceptNode "Sequence-19-Paths and squares")
-)
-(MemberLink
-  (ConceptNode "Pattern-129")
-  (ConceptNode "Sequence-19-Paths and squares")
-)
-(MemberLink
-  (ConceptNode "Pattern-130")
-  (ConceptNode "Sequence-19-Paths and squares")
-)
-(MemberLink
-  (ConceptNode "Pattern-131")
   (ConceptNode "Sequence-19-Paths and squares")
 )
 
@@ -1204,6 +1184,26 @@
 )
 
 (MemberLink
+  (ConceptNode "Pattern-127")
+  (ConceptNode "Sequence-20-Gradients and connection of space")
+)
+(MemberLink
+  (ConceptNode "Pattern-128")
+  (ConceptNode "Sequence-20-Gradients and connection of space")
+)
+(MemberLink
+  (ConceptNode "Pattern-129")
+  (ConceptNode "Sequence-20-Gradients and connection of space")
+)
+(MemberLink
+  (ConceptNode "Pattern-130")
+  (ConceptNode "Sequence-20-Gradients and connection of space")
+)
+(MemberLink
+  (ConceptNode "Pattern-131")
+  (ConceptNode "Sequence-20-Gradients and connection of space")
+)
+(MemberLink
   (ConceptNode "Pattern-132")
   (ConceptNode "Sequence-20-Gradients and connection of space")
 )
@@ -1217,34 +1217,6 @@
 )
 (MemberLink
   (ConceptNode "Pattern-135")
-  (ConceptNode "Sequence-20-Gradients and connection of space")
-)
-(MemberLink
-  (ConceptNode "Pattern-136")
-  (ConceptNode "Sequence-20-Gradients and connection of space")
-)
-(MemberLink
-  (ConceptNode "Pattern-137")
-  (ConceptNode "Sequence-20-Gradients and connection of space")
-)
-(MemberLink
-  (ConceptNode "Pattern-138")
-  (ConceptNode "Sequence-20-Gradients and connection of space")
-)
-(MemberLink
-  (ConceptNode "Pattern-139")
-  (ConceptNode "Sequence-20-Gradients and connection of space")
-)
-(MemberLink
-  (ConceptNode "Pattern-140")
-  (ConceptNode "Sequence-20-Gradients and connection of space")
-)
-(MemberLink
-  (ConceptNode "Pattern-141")
-  (ConceptNode "Sequence-20-Gradients and connection of space")
-)
-(MemberLink
-  (ConceptNode "Pattern-142")
   (ConceptNode "Sequence-20-Gradients and connection of space")
 )
 
@@ -1282,6 +1254,34 @@
 )
 
 (MemberLink
+  (ConceptNode "Pattern-136")
+  (ConceptNode "Sequence-21-The most important areas and rooms (in a house)")
+)
+(MemberLink
+  (ConceptNode "Pattern-137")
+  (ConceptNode "Sequence-21-The most important areas and rooms (in a house)")
+)
+(MemberLink
+  (ConceptNode "Pattern-138")
+  (ConceptNode "Sequence-21-The most important areas and rooms (in a house)")
+)
+(MemberLink
+  (ConceptNode "Pattern-139")
+  (ConceptNode "Sequence-21-The most important areas and rooms (in a house)")
+)
+(MemberLink
+  (ConceptNode "Pattern-140")
+  (ConceptNode "Sequence-21-The most important areas and rooms (in a house)")
+)
+(MemberLink
+  (ConceptNode "Pattern-141")
+  (ConceptNode "Sequence-21-The most important areas and rooms (in a house)")
+)
+(MemberLink
+  (ConceptNode "Pattern-142")
+  (ConceptNode "Sequence-21-The most important areas and rooms (in a house)")
+)
+(MemberLink
   (ConceptNode "Pattern-143")
   (ConceptNode "Sequence-21-The most important areas and rooms (in a house)")
 )
@@ -1291,30 +1291,6 @@
 )
 (MemberLink
   (ConceptNode "Pattern-145")
-  (ConceptNode "Sequence-21-The most important areas and rooms (in a house)")
-)
-(MemberLink
-  (ConceptNode "Pattern-146")
-  (ConceptNode "Sequence-21-The most important areas and rooms (in a house)")
-)
-(MemberLink
-  (ConceptNode "Pattern-147")
-  (ConceptNode "Sequence-21-The most important areas and rooms (in a house)")
-)
-(MemberLink
-  (ConceptNode "Pattern-148")
-  (ConceptNode "Sequence-21-The most important areas and rooms (in a house)")
-)
-(MemberLink
-  (ConceptNode "Pattern-149")
-  (ConceptNode "Sequence-21-The most important areas and rooms (in a house)")
-)
-(MemberLink
-  (ConceptNode "Pattern-150")
-  (ConceptNode "Sequence-21-The most important areas and rooms (in a house)")
-)
-(MemberLink
-  (ConceptNode "Pattern-151")
   (ConceptNode "Sequence-21-The most important areas and rooms (in a house)")
 )
 
@@ -1352,43 +1328,31 @@
 )
 
 (MemberLink
+  (ConceptNode "Pattern-146")
+  (ConceptNode "Sequence-22-The most important areas and rooms (in offices, workshops and public buildings)")
+)
+(MemberLink
+  (ConceptNode "Pattern-147")
+  (ConceptNode "Sequence-22-The most important areas and rooms (in offices, workshops and public buildings)")
+)
+(MemberLink
+  (ConceptNode "Pattern-148")
+  (ConceptNode "Sequence-22-The most important areas and rooms (in offices, workshops and public buildings)")
+)
+(MemberLink
+  (ConceptNode "Pattern-149")
+  (ConceptNode "Sequence-22-The most important areas and rooms (in offices, workshops and public buildings)")
+)
+(MemberLink
+  (ConceptNode "Pattern-150")
+  (ConceptNode "Sequence-22-The most important areas and rooms (in offices, workshops and public buildings)")
+)
+(MemberLink
+  (ConceptNode "Pattern-151")
+  (ConceptNode "Sequence-22-The most important areas and rooms (in offices, workshops and public buildings)")
+)
+(MemberLink
   (ConceptNode "Pattern-152")
-  (ConceptNode "Sequence-22-The most important areas and rooms (in offices, workshops and public buildings)")
-)
-(MemberLink
-  (ConceptNode "Pattern-153")
-  (ConceptNode "Sequence-22-The most important areas and rooms (in offices, workshops and public buildings)")
-)
-(MemberLink
-  (ConceptNode "Pattern-154")
-  (ConceptNode "Sequence-22-The most important areas and rooms (in offices, workshops and public buildings)")
-)
-(MemberLink
-  (ConceptNode "Pattern-155")
-  (ConceptNode "Sequence-22-The most important areas and rooms (in offices, workshops and public buildings)")
-)
-(MemberLink
-  (ConceptNode "Pattern-156")
-  (ConceptNode "Sequence-22-The most important areas and rooms (in offices, workshops and public buildings)")
-)
-(MemberLink
-  (ConceptNode "Pattern-157")
-  (ConceptNode "Sequence-22-The most important areas and rooms (in offices, workshops and public buildings)")
-)
-(MemberLink
-  (ConceptNode "Pattern-158")
-  (ConceptNode "Sequence-22-The most important areas and rooms (in offices, workshops and public buildings)")
-)
-(MemberLink
-  (ConceptNode "Pattern-159")
-  (ConceptNode "Sequence-22-The most important areas and rooms (in offices, workshops and public buildings)")
-)
-(MemberLink
-  (ConceptNode "Pattern-160")
-  (ConceptNode "Sequence-22-The most important areas and rooms (in offices, workshops and public buildings)")
-)
-(MemberLink
-  (ConceptNode "Pattern-161")
   (ConceptNode "Sequence-22-The most important areas and rooms (in offices, workshops and public buildings)")
 )
 
@@ -1426,43 +1390,27 @@
 )
 
 (MemberLink
-  (ConceptNode "Pattern-162")
+  (ConceptNode "Pattern-153")
   (ConceptNode "Sequence-23-Outbuildings and access to the street and gardens")
 )
 (MemberLink
-  (ConceptNode "Pattern-163")
+  (ConceptNode "Pattern-154")
   (ConceptNode "Sequence-23-Outbuildings and access to the street and gardens")
 )
 (MemberLink
-  (ConceptNode "Pattern-164")
+  (ConceptNode "Pattern-155")
   (ConceptNode "Sequence-23-Outbuildings and access to the street and gardens")
 )
 (MemberLink
-  (ConceptNode "Pattern-165")
+  (ConceptNode "Pattern-156")
   (ConceptNode "Sequence-23-Outbuildings and access to the street and gardens")
 )
 (MemberLink
-  (ConceptNode "Pattern-166")
+  (ConceptNode "Pattern-157")
   (ConceptNode "Sequence-23-Outbuildings and access to the street and gardens")
 )
 (MemberLink
-  (ConceptNode "Pattern-167")
-  (ConceptNode "Sequence-23-Outbuildings and access to the street and gardens")
-)
-(MemberLink
-  (ConceptNode "Pattern-168")
-  (ConceptNode "Sequence-23-Outbuildings and access to the street and gardens")
-)
-(MemberLink
-  (ConceptNode "Pattern-169")
-  (ConceptNode "Sequence-23-Outbuildings and access to the street and gardens")
-)
-(MemberLink
-  (ConceptNode "Pattern-170")
-  (ConceptNode "Sequence-23-Outbuildings and access to the street and gardens")
-)
-(MemberLink
-  (ConceptNode "Pattern-171")
+  (ConceptNode "Pattern-158")
   (ConceptNode "Sequence-23-Outbuildings and access to the street and gardens")
 )
 
@@ -1500,47 +1448,43 @@
 )
 
 (MemberLink
-  (ConceptNode "Pattern-172")
+  (ConceptNode "Pattern-159")
   (ConceptNode "Sequence-24-Knit the inside of the building to the outside")
 )
 (MemberLink
-  (ConceptNode "Pattern-173")
+  (ConceptNode "Pattern-160")
   (ConceptNode "Sequence-24-Knit the inside of the building to the outside")
 )
 (MemberLink
-  (ConceptNode "Pattern-174")
+  (ConceptNode "Pattern-161")
   (ConceptNode "Sequence-24-Knit the inside of the building to the outside")
 )
 (MemberLink
-  (ConceptNode "Pattern-175")
+  (ConceptNode "Pattern-162")
   (ConceptNode "Sequence-24-Knit the inside of the building to the outside")
 )
 (MemberLink
-  (ConceptNode "Pattern-176")
+  (ConceptNode "Pattern-163")
   (ConceptNode "Sequence-24-Knit the inside of the building to the outside")
 )
 (MemberLink
-  (ConceptNode "Pattern-177")
+  (ConceptNode "Pattern-164")
   (ConceptNode "Sequence-24-Knit the inside of the building to the outside")
 )
 (MemberLink
-  (ConceptNode "Pattern-178")
+  (ConceptNode "Pattern-165")
   (ConceptNode "Sequence-24-Knit the inside of the building to the outside")
 )
 (MemberLink
-  (ConceptNode "Pattern-179")
+  (ConceptNode "Pattern-166")
   (ConceptNode "Sequence-24-Knit the inside of the building to the outside")
 )
 (MemberLink
-  (ConceptNode "Pattern-180")
+  (ConceptNode "Pattern-167")
   (ConceptNode "Sequence-24-Knit the inside of the building to the outside")
 )
 (MemberLink
-  (ConceptNode "Pattern-181")
-  (ConceptNode "Sequence-24-Knit the inside of the building to the outside")
-)
-(MemberLink
-  (ConceptNode "Pattern-182")
+  (ConceptNode "Pattern-168")
   (ConceptNode "Sequence-24-Knit the inside of the building to the outside")
 )
 
@@ -1578,31 +1522,43 @@
 )
 
 (MemberLink
-  (ConceptNode "Pattern-183")
+  (ConceptNode "Pattern-169")
   (ConceptNode "Sequence-25-Arrange the gardens, and the places in the gardens")
 )
 (MemberLink
-  (ConceptNode "Pattern-184")
+  (ConceptNode "Pattern-170")
   (ConceptNode "Sequence-25-Arrange the gardens, and the places in the gardens")
 )
 (MemberLink
-  (ConceptNode "Pattern-185")
+  (ConceptNode "Pattern-171")
   (ConceptNode "Sequence-25-Arrange the gardens, and the places in the gardens")
 )
 (MemberLink
-  (ConceptNode "Pattern-186")
+  (ConceptNode "Pattern-172")
   (ConceptNode "Sequence-25-Arrange the gardens, and the places in the gardens")
 )
 (MemberLink
-  (ConceptNode "Pattern-187")
+  (ConceptNode "Pattern-173")
   (ConceptNode "Sequence-25-Arrange the gardens, and the places in the gardens")
 )
 (MemberLink
-  (ConceptNode "Pattern-188")
+  (ConceptNode "Pattern-174")
   (ConceptNode "Sequence-25-Arrange the gardens, and the places in the gardens")
 )
 (MemberLink
-  (ConceptNode "Pattern-189")
+  (ConceptNode "Pattern-175")
+  (ConceptNode "Sequence-25-Arrange the gardens, and the places in the gardens")
+)
+(MemberLink
+  (ConceptNode "Pattern-176")
+  (ConceptNode "Sequence-25-Arrange the gardens, and the places in the gardens")
+)
+(MemberLink
+  (ConceptNode "Pattern-177")
+  (ConceptNode "Sequence-25-Arrange the gardens, and the places in the gardens")
+)
+(MemberLink
+  (ConceptNode "Pattern-178")
   (ConceptNode "Sequence-25-Arrange the gardens, and the places in the gardens")
 )
 
@@ -1640,31 +1596,47 @@
 )
 
 (MemberLink
-  (ConceptNode "Pattern-190")
+  (ConceptNode "Pattern-179")
   (ConceptNode "Sequence-26-Inside, attach necessary minor rooms and alcoves")
 )
 (MemberLink
-  (ConceptNode "Pattern-191")
+  (ConceptNode "Pattern-180")
   (ConceptNode "Sequence-26-Inside, attach necessary minor rooms and alcoves")
 )
 (MemberLink
-  (ConceptNode "Pattern-192")
+  (ConceptNode "Pattern-181")
   (ConceptNode "Sequence-26-Inside, attach necessary minor rooms and alcoves")
 )
 (MemberLink
-  (ConceptNode "Pattern-193")
+  (ConceptNode "Pattern-182")
   (ConceptNode "Sequence-26-Inside, attach necessary minor rooms and alcoves")
 )
 (MemberLink
-  (ConceptNode "Pattern-194")
+  (ConceptNode "Pattern-183")
   (ConceptNode "Sequence-26-Inside, attach necessary minor rooms and alcoves")
 )
 (MemberLink
-  (ConceptNode "Pattern-195")
+  (ConceptNode "Pattern-184")
   (ConceptNode "Sequence-26-Inside, attach necessary minor rooms and alcoves")
 )
 (MemberLink
-  (ConceptNode "Pattern-196")
+  (ConceptNode "Pattern-185")
+  (ConceptNode "Sequence-26-Inside, attach necessary minor rooms and alcoves")
+)
+(MemberLink
+  (ConceptNode "Pattern-186")
+  (ConceptNode "Sequence-26-Inside, attach necessary minor rooms and alcoves")
+)
+(MemberLink
+  (ConceptNode "Pattern-187")
+  (ConceptNode "Sequence-26-Inside, attach necessary minor rooms and alcoves")
+)
+(MemberLink
+  (ConceptNode "Pattern-188")
+  (ConceptNode "Sequence-26-Inside, attach necessary minor rooms and alcoves")
+)
+(MemberLink
+  (ConceptNode "Pattern-189")
   (ConceptNode "Sequence-26-Inside, attach necessary minor rooms and alcoves")
 )
 

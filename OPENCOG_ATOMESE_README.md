@@ -119,7 +119,7 @@ The generated Atomese creates a rich knowledge hypergraph:
 - **36 Sequences** grouping related patterns
 - **253 ImplicationLinks** from meta-pattern to all patterns
 - **253 InheritanceLinks** for pattern-category relationships
-- **260 MemberLinks** for pattern-sequence relationships
+- **253 MemberLinks** for pattern-sequence relationships
 - **126+ EvaluationLinks** for property assertions
 
 Total: ~1,900 nodes and ~800 links
