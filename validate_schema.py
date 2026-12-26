@@ -7,6 +7,15 @@ import json
 import re
 from collections import Counter
 from pathlib import Path
+from typing import Any, Dict, List
+
+# The site lists the patterns on one page per rating
+RATING_PAGES = {
+    2: Path("markdown/apl/Hierarchies - Two Asterisks.md"),
+    1: Path("markdown/apl/Hierarchies - One Asterisk.md"),
+    0: Path("markdown/apl/Hierarchies - No asterisks.md"),
+}
+UNLISTED_ON_RATING_PAGES = {11, 123}  # These pages leave out two patterns
 
 def validate_pattern_structure(pattern, name="Pattern"):
     """Validate a pattern object structure."""
@@ -122,6 +131,40 @@ def validate_sequence_membership(sequences, categories):
     
     return errors
 
+def read_rating_pages() -> Dict[int, int]:
+    """Read each pattern's asterisks from the site's three Hierarchies pages.
+
+    populate_pattern_json.py reads APL Left.md, so these pages are an independent check on it.
+    """
+    return {
+        int(number): asterisks
+        for asterisks, page in RATING_PAGES.items()
+        for number in re.findall(r"apl(\d{3})\.htm", page.read_text(encoding="utf-8"))
+    }
+
+def validate_ratings(patterns: List[Dict[str, Any]], source: str) -> List[str]:
+    """Check that all 253 patterns are rated, and rated as on the Hierarchies pages."""
+    errors = []
+    
+    expected = read_rating_pages()
+    unlisted = set(range(1, 254)) - set(expected)
+    if unlisted != UNLISTED_ON_RATING_PAGES:
+        errors.append(f"The Hierarchies pages should leave out only {sorted(UNLISTED_ON_RATING_PAGES)}, "
+                      f"but leave out {sorted(unlisted)}")
+    
+    ratings = {pattern["number"]: pattern.get("asterisks") for pattern in patterns}
+    unrated = [n for n in range(1, 254) if ratings.get(n) is None]
+    if unrated:
+        errors.append(f"{source}: no asterisks for {len(unrated)} patterns "
+                      f"(was populate_pattern_json.py run?): {unrated}")
+    for asterisks in RATING_PAGES:
+        wrong = [n for n in sorted(expected) if expected[n] == asterisks
+                 and n not in unrated and ratings[n] != asterisks]
+        if wrong:
+            errors.append(f"{source}: {len(wrong)} patterns should have asterisks={asterisks}: {wrong}")
+    
+    return errors
+
 def main():
     """Main validation function."""
     
@@ -176,6 +219,12 @@ def main():
             else:
                 errors.append(f"Expected 36 sequences, found {len(pattern_language['sequences'])}")
         
+        # Validate ratings
+        rating_errors = validate_ratings(pattern_language.get("patterns", []), pattern_lang_file.name)
+        errors.extend(rating_errors)
+        if not rating_errors:
+            print("✓ Asterisks match the Hierarchies pages (which leave out patterns 11 and 123)")
+        
         # Check usage instructions
         if "usage_instructions" in pattern_language:
             print("✓ Found usage instructions")
@@ -196,13 +245,16 @@ def main():
     
     print(f"\n=== Individual Files ===")
     
+    category_patterns = []
     for file_name in individual_files:
         file_path = Path(file_name)
         if file_path.exists():
             print(f"✓ Found {file_name}")
             try:
                 with open(file_path) as f:
-                    json.load(f)  # Validate JSON format
+                    data = json.load(f)  # Validate JSON format
+                if file_name.startswith("category_"):
+                    category_patterns.extend(data.get("patterns", []))
                 print(f"✓ {file_name} is valid JSON")
             except json.JSONDecodeError as e:
                 errors.append(f"{file_name}: Invalid JSON - {e}")
@@ -210,6 +262,12 @@ def main():
         else:
             errors.append(f"Missing {file_name}")
             print(f"✗ Missing {file_name}")
+    
+    # The category files hold their own copy of the ratings
+    rating_errors = validate_ratings(category_patterns, "category_*.json")
+    errors.extend(rating_errors)
+    if not rating_errors:
+        print("✓ Asterisks in the category files match the Hierarchies pages")
     
     # Summary
     print(f"\n=== Validation Summary ===")
