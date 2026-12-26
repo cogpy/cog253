@@ -147,7 +147,7 @@ def main():
     missing = [f for f in required_files if not Path(f).exists()]
     if missing:
         print(f"❌ Missing files: {missing}")
-        print("Run 'python3 generate_pattern_schema.py' first")
+        print("Run 'python3 generate_pattern_schema.py' and 'python3 populate_pattern_json.py' first")
         return
     
     # Run demonstrations

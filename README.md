@@ -55,11 +55,18 @@ See `ARCHETYPAL_SCHEMA_README.md` for detailed information about the archetypal 
 ### Generating Schemas
 
 ```bash
-# Generate APL Pattern Language schema
+# Generate APL Pattern Language schema, then fill in its 253 patterns.
+# Always run both: the first one leaves the pattern list empty.
 python3 generate_pattern_schema.py
+python3 populate_pattern_json.py
 
-# Generate Archetypal Pattern schema
+# Generate Archetypal Pattern schema, then restore all 253 patterns.
+# Always run all four: the second one leaves only 102 patterns, without
+# their relationships or domain content.
+python3 extract_all_patterns.py
 python3 generate_archetypal_schema.py
+python3 update_archetypal_patterns.py
+python3 update_archetypal_with_domain_content.py
 ```
 
 ### Testing Schemas
