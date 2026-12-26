@@ -29,9 +29,15 @@ This document summarizes the completion of the repository model for all 253 APL 
   - Following patterns (relationships)
 
 **Pattern Distribution:**
-- Towns (Patterns 1-94): 94 patterns with ** (2 asterisks)
-- Buildings (Patterns 95-204): 110 patterns with * (1 asterisk)
-- Construction (Patterns 205-253): 49 patterns with no asterisk
+
+| Category | Patterns | ** (2 asterisks) | * (1 asterisk) | No asterisk |
+|----------|----------|------------------|----------------|-------------|
+| Towns (1-94) | 94 | 27 | 46 | 21 |
+| Buildings (95-204) | 110 | 37 | 51 | 22 |
+| Construction (205-253) | 49 | 20 | 17 | 12 |
+| Total | 253 | 84 | 114 | 55 |
+
+The asterisks are Alexander's confidence in each individual pattern and do not depend on its category. `populate_pattern_json.py` reads them from `markdown/apl/APL Left.md`.
 
 ### 3. Category Files Generated
 

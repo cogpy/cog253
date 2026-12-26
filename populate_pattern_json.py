@@ -4,6 +4,7 @@ Populate pattern_language_generated.json with data from all 253 APL markdown fil
 This reads the markdown files and extracts:
 - Pattern number
 - Pattern name
+- Asterisks (from the index page APL Left.md)
 - Problem statement
 - Context
 - Solution
@@ -16,12 +17,28 @@ from pathlib import Path
 from typing import Dict, List, Any, Optional
 
 # Constants for pattern categorization
-PATTERN_TOWNS_END = 94  # Patterns 1-94 are Towns (** asterisks)
-PATTERN_BUILDINGS_END = 204  # Patterns 95-204 are Buildings (* asterisks)
-PATTERN_TOTAL = 253  # Total number of patterns (205-253 are Construction, no asterisks)
+PATTERN_TOWNS_END = 94  # Patterns 1-94 are Towns
+PATTERN_BUILDINGS_END = 204  # Patterns 95-204 are Buildings
+PATTERN_TOTAL = 253  # Total number of patterns (205-253 are Construction)
 
 
-def extract_pattern_from_markdown(filepath: Path) -> Optional[Dict[str, Any]]:
+def read_asterisks(index_file: Path) -> Dict[int, int]:
+    """Read each pattern's asterisks from the site's index of all 253 patterns.
+    
+    The asterisks are Alexander's confidence in that one pattern, and end its title in
+    the index: '[159 Light On Two Sides Of Every Room** ](http://.../apl159.htm)'.
+    The number comes from the link, because pattern 1's title starts with 'I.'.
+    """
+    links = re.findall(r'\[([^\]]+)\]\([^)]*apl(\d{3})\.htm\)', index_file.read_text(encoding='utf-8'))
+    asterisks = {int(number): len(re.search(r'\**$', title.rstrip()).group()) for title, number in links}
+    
+    missing = [n for n in range(1, PATTERN_TOTAL + 1) if n not in asterisks]
+    if missing:
+        raise ValueError(f"{index_file} has no title for patterns {missing}")
+    return asterisks
+
+
+def extract_pattern_from_markdown(filepath: Path, asterisks: Dict[int, int]) -> Optional[Dict[str, Any]]:
     """Extract pattern information from a markdown file."""
     try:
         with open(filepath, 'r', encoding='utf-8') as f:
@@ -38,17 +55,6 @@ def extract_pattern_from_markdown(filepath: Path) -> Optional[Dict[str, Any]]:
     
     pattern_num = int(title_match.group(1))
     pattern_name = title_match.group(2).strip()
-    
-    # Determine asterisks based on pattern number ranges (from APL hierarchy)
-    # ** = patterns 1-94 (Towns - most important)
-    # * = patterns 95-204 (Buildings)
-    # no asterisk = patterns 205-253 (Construction)
-    if pattern_num <= PATTERN_TOWNS_END:
-        asterisks = 2
-    elif pattern_num <= PATTERN_BUILDINGS_END:
-        asterisks = 1
-    else:
-        asterisks = 0
     
     # Extract Problem section
     problem = ""
@@ -117,7 +123,7 @@ def extract_pattern_from_markdown(filepath: Path) -> Optional[Dict[str, Any]]:
         "id": f"apl{pattern_num}",
         "number": pattern_num,
         "name": pattern_name,
-        "asterisks": asterisks,
+        "asterisks": asterisks[pattern_num],
         "context": context,
         "problem": problem,
         "solution": solution,
@@ -220,12 +226,13 @@ def populate_pattern_json():
     
     # Extract patterns from markdown files
     markdown_dir = Path('markdown/apl')
+    asterisks = read_asterisks(markdown_dir / 'APL Left.md')
     patterns = []
     
     for i in range(1, PATTERN_TOTAL + 1):
         md_file = markdown_dir / f"apl{i:03d}.md"
         if md_file.exists():
-            pattern = extract_pattern_from_markdown(md_file)
+            pattern = extract_pattern_from_markdown(md_file, asterisks)
             if pattern:
                 patterns.append(pattern)
                 if i % 50 == 0:
