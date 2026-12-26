@@ -65,7 +65,7 @@ Interactive demonstrations:
 - EvaluationLink: Property assertions (≈780)
 - InheritanceLink: Category memberships (≈290)
 - ImplicationLink: Pattern dependencies (≈250)
-- MemberLink: Sequence memberships (≈260)
+- MemberLink: Sequence memberships (253)
 - ListLink: Argument collections (≈120)
 
 ### Content Representation

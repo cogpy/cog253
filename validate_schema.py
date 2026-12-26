@@ -4,6 +4,8 @@ Validate the generated Pattern Language schema and data files.
 """
 
 import json
+import re
+from collections import Counter
 from pathlib import Path
 
 def validate_pattern_structure(pattern, name="Pattern"):
@@ -82,6 +84,44 @@ def validate_sequence_structure(sequence, name="Sequence"):
     
     return errors
 
+def read_left_index():
+    """Read the pattern numbers of each sequence from the site's other index page.
+
+    The generator reads aplbullets.md, so this page is an independent check on it.
+    """
+    groups = [[]]
+    for line in Path("markdown/apl/APL Left.md").read_text(encoding="utf-8").splitlines():
+        numbers = [int(n) for n in dict.fromkeys(re.findall(r"apl(\d{3})\.htm", line))]
+        if numbers:
+            groups[-1].extend(numbers)
+        elif line.strip() and groups[-1]:
+            groups.append([])
+    return [group for group in groups if group]
+
+def validate_sequence_membership(sequences, categories):
+    """Check that the sequences divide the 253 patterns as Alexander's index does."""
+    errors = []
+    
+    counts = Counter(n for sequence in sequences for n in sequence["patterns"])
+    wrong = sorted(n for n in set(counts) | set(range(1, 254)) if counts[n] != 1 or not 1 <= n <= 253)
+    if wrong:
+        errors.append(f"Each of the 253 patterns must be in exactly one sequence; check {wrong}")
+    
+    ranges = {category["name"]: category["pattern_range"] for category in categories}
+    for sequence in sequences:
+        limits = ranges[sequence["category"]]
+        if not all(limits["start"] <= n <= limits["end"] for n in sequence["patterns"]):
+            errors.append(f"Sequence {sequence['id']}: patterns outside {sequence['category']}")
+    
+    index = read_left_index()
+    if len(index) != len(sequences):
+        errors.append(f"The index page has {len(index)} groups for {len(sequences)} sequences")
+    for sequence, expected in zip(sequences, index):
+        if sequence["patterns"] != expected:
+            errors.append(f"Sequence {sequence['id']}: has {sequence['patterns']}, the index has {expected}")
+    
+    return errors
+
 def main():
     """Main validation function."""
     
@@ -128,6 +168,11 @@ def main():
                 if not any(seq_errors for sequence in pattern_language["sequences"] 
                           for seq_errors in [validate_sequence_structure(sequence)]):
                     print("✓ All sequences have valid structure")
+                membership_errors = validate_sequence_membership(pattern_language["sequences"],
+                                                                 pattern_language["categories"])
+                errors.extend(membership_errors)
+                if not membership_errors:
+                    print("✓ Sequences hold each of the 253 patterns once, as in Alexander's index")
             else:
                 errors.append(f"Expected 36 sequences, found {len(pattern_language['sequences'])}")
         
