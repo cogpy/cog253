@@ -226,7 +226,7 @@ def generate_atomese_from_json() -> None:
     pattern_lang_file = Path("pattern_language_generated.json")
     if not pattern_lang_file.exists():
         print("Error: pattern_language_generated.json not found")
-        print("Run 'python3 generate_pattern_schema.py' first")
+        print("Run 'python3 generate_pattern_schema.py' and 'python3 populate_pattern_json.py' first")
         return
     
     with open(pattern_lang_file) as f:

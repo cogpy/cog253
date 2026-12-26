@@ -172,9 +172,17 @@ The schema defines 10 core placeholders used across patterns:
 ### Generate Archetypal Patterns
 
 ```bash
-# Generate the schema and pattern specifications
+# Read the 253 UIA patterns and their relationships
+python3 extract_all_patterns.py
+# Generate the schema and the 102 patterns in markdown/arc/
 python3 generate_archetypal_schema.py
+# Add the other 151 patterns and all relationships
+python3 update_archetypal_patterns.py
+# Add the domain content
+python3 update_archetypal_with_domain_content.py
 ```
+
+Always run all four, in this order. `generate_archetypal_schema.py` on its own leaves only 102 patterns, without their relationships or domain content.
 
 This creates:
 - `archetypal_pattern_schema.json` - Schema definition
@@ -312,7 +320,7 @@ Potential extensions to the schema:
 To add or modify archetypal patterns:
 
 1. Update markdown files in `markdown/arc/`
-2. Regenerate schema: `python3 generate_archetypal_schema.py`
+2. Regenerate the schema and patterns with the four commands under "Generate Archetypal Patterns" above
 3. Run tests: `python3 test_archetypal_schema.py`
 4. Update documentation as needed
 

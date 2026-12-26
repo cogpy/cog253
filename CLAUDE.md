@@ -19,8 +19,17 @@ python3 validate_archetypal_patterns.py # Validate archetypal patterns
 
 ### Generate Schemas
 ```bash
-python3 generate_pattern_schema.py      # Generate APL Pattern Language schema
-python3 generate_archetypal_schema.py   # Generate Archetypal Pattern schema
+# APL patterns: always run both, in this order
+python3 generate_pattern_schema.py      # Generate APL Pattern Language schema (leaves the pattern list empty)
+python3 populate_pattern_json.py        # Fill in the 253 patterns
+
+# Archetypal patterns: always run all four, in this order
+python3 extract_all_patterns.py         # Read the 253 UIA patterns and their relationships
+python3 generate_archetypal_schema.py   # Generate Archetypal Pattern schema (leaves only 102 patterns)
+python3 update_archetypal_patterns.py   # Add the other 151 patterns and all relationships
+python3 update_archetypal_with_domain_content.py # Add the domain content
+
+# Atomese, from the APL patterns
 python3 generate_opencog_atomese.py     # Generate base Atomese files
 python3 generate_enhanced_atomese.py    # Generate enhanced Atomese features
 ```
@@ -101,7 +110,7 @@ Domain transformations:
 
 ### Adding New Patterns
 1. Add markdown file to appropriate `markdown/` subdirectory
-2. Run `python3 generate_archetypal_schema.py` to regenerate schemas
+2. Run all the commands under "Generate Schemas" above, in order. Running only some of them loses data
 3. Run `python3 test_archetypal_schema.py` to validate
 4. Update documentation if needed
 
