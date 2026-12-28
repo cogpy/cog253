@@ -108,7 +108,7 @@ All validation tests pass successfully:
 *Note: Some patterns in the markdown files have minimal content, which is reflected in the lower coverage percentages. The extraction accurately represents what's in the source markdown files.*
 
 ### File Structure
-- **268** markdown files in `markdown/apl/` (253 patterns + 15 auxiliary files)
+- **267** markdown files in `markdown/apl/` (253 patterns + 14 auxiliary files)
 - **253** markdown files in `markdown/uia/`
 - **103** markdown files in `markdown/arc/`
 
