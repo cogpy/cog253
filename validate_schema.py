@@ -165,6 +165,13 @@ def validate_ratings(patterns: List[Dict[str, Any]], source: str) -> List[str]:
     
     return errors
 
+def validate_names(patterns: List[Dict[str, Any]], source: str) -> List[str]:
+    """Check that each name is the title alone, without the pattern's number or stray punctuation."""
+    wrong = [pattern["name"] for pattern in patterns if not pattern["name"][:1].isalpha()]
+    if wrong:
+        return [f"{source}: {len(wrong)} names do not start with a letter: {wrong}"]
+    return []
+
 def main():
     """Main validation function."""
     
@@ -225,6 +232,12 @@ def main():
         if not rating_errors:
             print("✓ Asterisks match the Hierarchies pages (which leave out patterns 11 and 123)")
         
+        # Validate names
+        name_errors = validate_names(pattern_language.get("patterns", []), pattern_lang_file.name)
+        errors.extend(name_errors)
+        if not name_errors:
+            print("✓ Pattern names hold no number or stray punctuation")
+        
         # Check usage instructions
         if "usage_instructions" in pattern_language:
             print("✓ Found usage instructions")
@@ -263,7 +276,8 @@ def main():
             errors.append(f"Missing {file_name}")
             print(f"✗ Missing {file_name}")
     
-    # The category files hold their own copy of the ratings
+    # The category files hold their own copy of the names and ratings
+    errors.extend(validate_names(category_patterns, "category_*.json"))
     rating_errors = validate_ratings(category_patterns, "category_*.json")
     errors.extend(rating_errors)
     if not rating_errors:

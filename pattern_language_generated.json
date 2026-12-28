@@ -1543,7 +1543,7 @@
     {
       "id": "apl6",
       "number": 6,
-      "name": "6 COUNTRY TOWNS",
+      "name": "COUNTRY TOWNS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -1560,7 +1560,7 @@
     {
       "id": "apl7",
       "number": 7,
-      "name": "7 THE COUNTRYSIDE",
+      "name": "THE COUNTRYSIDE",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -1580,7 +1580,7 @@
     {
       "id": "apl8",
       "number": 8,
-      "name": "8 MOSAIC OF SUBCULTURES",
+      "name": "MOSAIC OF SUBCULTURES",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -1598,7 +1598,7 @@
     {
       "id": "apl9",
       "number": 9,
-      "name": "9 SCATTERED WORK",
+      "name": "SCATTERED WORK",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -1618,7 +1618,7 @@
     {
       "id": "apl10",
       "number": 10,
-      "name": "10 MAGIC OF THE CITY",
+      "name": "MAGIC OF THE CITY",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -1847,7 +1847,7 @@
     {
       "id": "apl20",
       "number": 20,
-      "name": "20 MINI-BUSES",
+      "name": "MINI-BUSES",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -1865,7 +1865,7 @@
     {
       "id": "apl21",
       "number": 21,
-      "name": "21 FOUR-STORY LIMIT",
+      "name": "FOUR-STORY LIMIT",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -1887,7 +1887,7 @@
     {
       "id": "apl22",
       "number": 22,
-      "name": "22 NINE PER CENT PARKING",
+      "name": "NINE PER CENT PARKING",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -1907,7 +1907,7 @@
     {
       "id": "apl23",
       "number": 23,
-      "name": "23 PARALLEL ROADS",
+      "name": "PARALLEL ROADS",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -1930,7 +1930,7 @@
     {
       "id": "apl24",
       "number": 24,
-      "name": "24 SACRED SITES",
+      "name": "SACRED SITES",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -1947,7 +1947,7 @@
     {
       "id": "apl25",
       "number": 25,
-      "name": "25 ACCESS TO WATER",
+      "name": "ACCESS TO WATER",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -1965,7 +1965,7 @@
     {
       "id": "apl26",
       "number": 26,
-      "name": "26 LIFE CYCLE",
+      "name": "LIFE CYCLE",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -1999,7 +1999,7 @@
     {
       "id": "apl27",
       "number": 27,
-      "name": "27 MEN AND WOMEN",
+      "name": "MEN AND WOMEN",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -2017,7 +2017,7 @@
     {
       "id": "apl28",
       "number": 28,
-      "name": "28 ECCENTRIC NUCLEUS",
+      "name": "ECCENTRIC NUCLEUS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -2042,7 +2042,7 @@
     {
       "id": "apl29",
       "number": 29,
-      "name": "29 DENSITY RINGS",
+      "name": "DENSITY RINGS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -2065,7 +2065,7 @@
     {
       "id": "apl30",
       "number": 30,
-      "name": "30 ACTIVITY NODES",
+      "name": "ACTIVITY NODES",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -2102,7 +2102,7 @@
     {
       "id": "apl31",
       "number": 31,
-      "name": "31 PROMENADE",
+      "name": "PROMENADE",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -2125,7 +2125,7 @@
     {
       "id": "apl32",
       "number": 32,
-      "name": "32 SHOPPING STREET",
+      "name": "SHOPPING STREET",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -2149,7 +2149,7 @@
     {
       "id": "apl33",
       "number": 33,
-      "name": "33 NIGHT LIFE",
+      "name": "NIGHT LIFE",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -2172,7 +2172,7 @@
     {
       "id": "apl34",
       "number": 34,
-      "name": "34 INTERCHANGE",
+      "name": "INTERCHANGE",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -2195,7 +2195,7 @@
     {
       "id": "apl35",
       "number": 35,
-      "name": "35 HOUSEHOLD MIX",
+      "name": "HOUSEHOLD MIX",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -2218,7 +2218,7 @@
     {
       "id": "apl36",
       "number": 36,
-      "name": "36 DEGREES OF PUBLICNESS",
+      "name": "DEGREES OF PUBLICNESS",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -2242,7 +2242,7 @@
     {
       "id": "apl37",
       "number": 37,
-      "name": "37 HOUSE CLUSTER",
+      "name": "HOUSE CLUSTER",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -2270,7 +2270,7 @@
     {
       "id": "apl38",
       "number": 38,
-      "name": "38 ROW HOUSES",
+      "name": "ROW HOUSES",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -2295,7 +2295,7 @@
     {
       "id": "apl39",
       "number": 39,
-      "name": "39 HOUSING HILL",
+      "name": "HOUSING HILL",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -2317,7 +2317,7 @@
     {
       "id": "apl40",
       "number": 40,
-      "name": "40 OLD PEOPLE EVERYWHERE",
+      "name": "OLD PEOPLE EVERYWHERE",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -2339,7 +2339,7 @@
     {
       "id": "apl41",
       "number": 41,
-      "name": "41 WORK COMMUNITY",
+      "name": "WORK COMMUNITY",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -2365,7 +2365,7 @@
     {
       "id": "apl42",
       "number": 42,
-      "name": "42 INDUSTRIAL RIBBON",
+      "name": "INDUSTRIAL RIBBON",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -2385,7 +2385,7 @@
     {
       "id": "apl43",
       "number": 43,
-      "name": "43 UNIVERSITY AS MARKETPLACE",
+      "name": "UNIVERSITY AS A MARKETPLACE",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -2407,7 +2407,7 @@
     {
       "id": "apl44",
       "number": 44,
-      "name": "44 LOCAL TOWN HALL",
+      "name": "LOCAL TOWN HALL",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -2428,7 +2428,7 @@
     {
       "id": "apl45",
       "number": 45,
-      "name": "45 NECKLACE OF COMMUNITY PROJECTS",
+      "name": "NECKLACE OF COMMUNITY PROJECTS",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -2449,7 +2449,7 @@
     {
       "id": "apl46",
       "number": 46,
-      "name": "46 MARKET OF MANY SHOPS",
+      "name": "MARKET OF MANY SHOPS",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -2469,7 +2469,7 @@
     {
       "id": "apl47",
       "number": 47,
-      "name": "47 HEALTH CENTER",
+      "name": "HEALTH CENTER",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -2491,7 +2491,7 @@
     {
       "id": "apl48",
       "number": 48,
-      "name": "48 HOUSING IN BETWEEN",
+      "name": "HOUSING IN BETWEEN",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -2511,7 +2511,7 @@
     {
       "id": "apl49",
       "number": 49,
-      "name": "49 LOOPED LOCAL ROADS",
+      "name": "LOOPED LOCAL ROADS",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -2534,7 +2534,7 @@
     {
       "id": "apl50",
       "number": 50,
-      "name": "50 T JUNCTIONS",
+      "name": "T JUNCTIONS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -2550,7 +2550,7 @@
     {
       "id": "apl51",
       "number": 51,
-      "name": "51 GREEN STREETS",
+      "name": "GREEN STREETS",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -2572,7 +2572,7 @@
     {
       "id": "apl52",
       "number": 52,
-      "name": "52 NETWORK OF PATHS AND CARS",
+      "name": "NETWORK OF PATHS AND CARS",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -2594,7 +2594,7 @@
     {
       "id": "apl53",
       "number": 53,
-      "name": "53 MAIN GATEWAYS",
+      "name": "MAIN GATEWAYS",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -2614,7 +2614,7 @@
     {
       "id": "apl54",
       "number": 54,
-      "name": "54 ROAD CROSSING",
+      "name": "ROAD CROSSING",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -2636,7 +2636,7 @@
     {
       "id": "apl55",
       "number": 55,
-      "name": "55 RAISED WALK",
+      "name": "RAISED WALK",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -2675,7 +2675,7 @@
     {
       "id": "apl57",
       "number": 57,
-      "name": "57 CHILDREN IN THE CITY",
+      "name": "CHILDREN IN THE CITY",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -2707,7 +2707,7 @@
     {
       "id": "apl58",
       "number": 58,
-      "name": "58 CARNIVAL",
+      "name": "CARNIVAL",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -2728,7 +2728,7 @@
     {
       "id": "apl59",
       "number": 59,
-      "name": "59 QUIET BACKS",
+      "name": "QUIET BACKS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -2748,7 +2748,7 @@
     {
       "id": "apl60",
       "number": 60,
-      "name": "60 ACCESSIBLE GREEN",
+      "name": "ACCESSIBLE GREEN",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -2774,7 +2774,7 @@
     {
       "id": "apl61",
       "number": 61,
-      "name": "61 SMALL PUBLIC SQUARES",
+      "name": "SMALL PUBLIC SQUARES",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -2798,7 +2798,7 @@
     {
       "id": "apl62",
       "number": 62,
-      "name": "62 HIGH PLACES",
+      "name": "HIGH PLACES",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -2818,7 +2818,7 @@
     {
       "id": "apl63",
       "number": 63,
-      "name": "63 DANCING IN THE STREETS",
+      "name": "DANCING IN THE STREET",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -2840,7 +2840,7 @@
     {
       "id": "apl64",
       "number": 64,
-      "name": "64 POOLS AND STREAMS",
+      "name": "POOLS AND STREAMS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -2862,7 +2862,7 @@
     {
       "id": "apl65",
       "number": 65,
-      "name": "65 BIRTH PLACES",
+      "name": "BIRTH PLACES",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -2884,7 +2884,7 @@
     {
       "id": "apl66",
       "number": 66,
-      "name": "66 HOLY GROUND",
+      "name": "HOLY GROUND",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -2903,7 +2903,7 @@
     {
       "id": "apl67",
       "number": 67,
-      "name": "67 COMMON LAND",
+      "name": "COMMON LAND",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -2929,7 +2929,7 @@
     {
       "id": "apl68",
       "number": 68,
-      "name": "68 CONNECTED PLAY",
+      "name": "CONNECTED PLAY",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -2949,7 +2949,7 @@
     {
       "id": "apl69",
       "number": 69,
-      "name": "69 PUBLIC OUTDOOR ROOM",
+      "name": "PUBLIC OUTDOOR ROOM",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -2981,7 +2981,7 @@
     {
       "id": "apl70",
       "number": 70,
-      "name": "70 GRAVE SITES",
+      "name": "GRAVE SITES",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -3001,7 +3001,7 @@
     {
       "id": "apl71",
       "number": 71,
-      "name": "71 STILL WATER",
+      "name": "STILL WATER",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -3025,7 +3025,7 @@
     {
       "id": "apl72",
       "number": 72,
-      "name": "72 LOCAL SPORTS",
+      "name": "LOCAL SPORTS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -3047,7 +3047,7 @@
     {
       "id": "apl73",
       "number": 73,
-      "name": "73 ADVENTURE PLAYGROUND",
+      "name": "ADVENTURE PLAYGROUND",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -3067,7 +3067,7 @@
     {
       "id": "apl74",
       "number": 74,
-      "name": "74 ANIMALS",
+      "name": "ANIMALS",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -3086,7 +3086,7 @@
     {
       "id": "apl75",
       "number": 75,
-      "name": "75 THE FAMILY",
+      "name": "THE FAMILY",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -3112,7 +3112,7 @@
     {
       "id": "apl76",
       "number": 76,
-      "name": "76 HOUSE FOR A SMALL FAMILY",
+      "name": "HOUSE FOR A SMALL FAMILY",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -3132,7 +3132,7 @@
     {
       "id": "apl77",
       "number": 77,
-      "name": "77 HOUSE FOR A COUPLE",
+      "name": "HOUSE FOR A COUPLE",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -3150,7 +3150,7 @@
     {
       "id": "apl78",
       "number": 78,
-      "name": "78 HOUSE FOR ONE PERSON",
+      "name": "HOUSE FOR ONE PERSON",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -3175,7 +3175,7 @@
     {
       "id": "apl79",
       "number": 79,
-      "name": "79 YOUR OWN HOME",
+      "name": "YOUR OWN HOME",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -3196,7 +3196,7 @@
     {
       "id": "apl80",
       "number": 80,
-      "name": "80 SELF-GOVERNING WORKSHOPS AND OFFICES",
+      "name": "SELF-GOVERNING WORKSHOPS AND OFFICES",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -3217,7 +3217,7 @@
     {
       "id": "apl81",
       "number": 81,
-      "name": "81 SMALL SERVICES WITHOUT RED TAPE",
+      "name": "SMALL SERVICES WITHOUT RED TAPE",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -3242,7 +3242,7 @@
     {
       "id": "apl82",
       "number": 82,
-      "name": "82 OFFICE CONNECTIONS",
+      "name": "OFFICE CONNECTIONS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -3264,7 +3264,7 @@
     {
       "id": "apl83",
       "number": 83,
-      "name": "83 MASTER AND APRENTICES",
+      "name": "MASTER AND APPRENTICES",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -3285,7 +3285,7 @@
     {
       "id": "apl84",
       "number": 84,
-      "name": "84 TEENAGE SOCIETY",
+      "name": "TEENAGE SOCIETY",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -3305,7 +3305,7 @@
     {
       "id": "apl85",
       "number": 85,
-      "name": "85 SHOPFRONT SCHOOLS",
+      "name": "SHOPFRONT SCHOOLS",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -3325,7 +3325,7 @@
     {
       "id": "apl86",
       "number": 86,
-      "name": "86 CHILDREN'S HOME",
+      "name": "CHILDREN'S HOME",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -3347,7 +3347,7 @@
     {
       "id": "apl87",
       "number": 87,
-      "name": "87 INDIVIDUALLY OWNED SHOPS",
+      "name": "INDIVIDUALLY OWNED SHOPS",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -3369,7 +3369,7 @@
     {
       "id": "apl88",
       "number": 88,
-      "name": "88 STREET CAFE",
+      "name": "STREET CAFE",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -3392,7 +3392,7 @@
     {
       "id": "apl89",
       "number": 89,
-      "name": "89 CORNER GROCERY",
+      "name": "CORNER GROCERY",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -3415,7 +3415,7 @@
     {
       "id": "apl90",
       "number": 90,
-      "name": "90 BEER HALL",
+      "name": "BEER HALL",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -3435,7 +3435,7 @@
     {
       "id": "apl91",
       "number": 91,
-      "name": "91 TRAVELLER'S INN",
+      "name": "TRAVELLER'S INN",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -3460,7 +3460,7 @@
     {
       "id": "apl92",
       "number": 92,
-      "name": "92 BUS STOP",
+      "name": "BUS STOP",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -3480,7 +3480,7 @@
     {
       "id": "apl93",
       "number": 93,
-      "name": "93 FOOD STANDS",
+      "name": "FOOD STANDS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -3503,7 +3503,7 @@
     {
       "id": "apl94",
       "number": 94,
-      "name": "94 SLEEPING IN PUBLIC",
+      "name": "SLEEPING IN PUBLIC",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -3526,7 +3526,7 @@
     {
       "id": "apl95",
       "number": 95,
-      "name": "95 BUILDING COMPLEX",
+      "name": "BUILDING COMPLEX",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -3549,7 +3549,7 @@
     {
       "id": "apl96",
       "number": 96,
-      "name": "96 NUMBER OF STORIES",
+      "name": "NUMBER OF STORIES",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -3573,7 +3573,7 @@
     {
       "id": "apl97",
       "number": 97,
-      "name": "97 SHIELDED PARKING",
+      "name": "SHIELDED PARKING",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -3601,7 +3601,7 @@
     {
       "id": "apl98",
       "number": 98,
-      "name": "98 CIRCULATION REALMS",
+      "name": "CIRCULATION REALMS",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -3626,7 +3626,7 @@
     {
       "id": "apl99",
       "number": 99,
-      "name": "99 MAIN BUILDING",
+      "name": "MAIN BUILDING",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -4972,7 +4972,7 @@
     {
       "id": "apl154",
       "number": 154,
-      "name": "...TEENAGER'S COTTAGE",
+      "name": "TEENAGER'S COTTAGE",
       "asterisks": 1,
       "context": ". . . in any house which has teenagers in it - THE FAMILY (75), HOUSE FOR A SMALL FAMILY (76) - it is necessary to give special consideration to their rooms - A ROOM OF ONE'S OWN (141). If possible, these rooms should be attached but separate, and made to help create the possibility of later being ROOMS TO RENT (153).",
       "problem": "If a teenager's place in the home does not reflect his need for a measure of independence, he will be locked in conflict with his family.",
@@ -5808,7 +5808,7 @@
     {
       "id": "apl192",
       "number": 192,
-      "name": "192 WINDOWS OVERLOOKING LIFE",
+      "name": "WINDOWS OVERLOOKING LIFE",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -5828,7 +5828,7 @@
     {
       "id": "apl193",
       "number": 193,
-      "name": "193 HALF-OPEN WALL",
+      "name": "HALF-OPEN WALL",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -5857,7 +5857,7 @@
     {
       "id": "apl194",
       "number": 194,
-      "name": "194 INTERIOR WINDOWS",
+      "name": "INTERIOR WINDOWS",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -5879,7 +5879,7 @@
     {
       "id": "apl195",
       "number": 195,
-      "name": "195 STAIRCASE VOLUME",
+      "name": "STAIRCASE VOLUME",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -5898,7 +5898,7 @@
     {
       "id": "apl196",
       "number": 196,
-      "name": "196 CORNER DOORS",
+      "name": "CORNER DOORS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -5919,7 +5919,7 @@
     {
       "id": "apl197",
       "number": 197,
-      "name": "197 THICK WALLS",
+      "name": "THICK WALLS",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -5946,7 +5946,7 @@
     {
       "id": "apl198",
       "number": 198,
-      "name": "198 CLOSETS BETWEEN ROOMS",
+      "name": "CLOSETS BETWEEN ROOMS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -5984,7 +5984,7 @@
     {
       "id": "apl200",
       "number": 200,
-      "name": "200 OPEN SHELVES",
+      "name": "OPEN SHELVES",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -6003,7 +6003,7 @@
     {
       "id": "apl201",
       "number": 201,
-      "name": "201 WAIST-HIGH SHELF",
+      "name": "WAIST-HIGH SHELF",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -6020,7 +6020,7 @@
     {
       "id": "apl202",
       "number": 202,
-      "name": "202 BUILT-IN SEATS",
+      "name": "BUILT-IN SEATS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -6039,7 +6039,7 @@
     {
       "id": "apl203",
       "number": 203,
-      "name": "203 CHILD CAVES",
+      "name": "CHILD CAVES",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -6058,7 +6058,7 @@
     {
       "id": "apl204",
       "number": 204,
-      "name": "204 SECRET PLACE",
+      "name": "SECRET PLACE",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -6076,7 +6076,7 @@
     {
       "id": "apl205",
       "number": 205,
-      "name": "205 STRUCTURE FOLLOWS SOCIAL SPACES",
+      "name": "STRUCTURE FOLLOWS SOCIAL SPACES",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -6095,7 +6095,7 @@
     {
       "id": "apl206",
       "number": 206,
-      "name": "206 EFFICIENT STRUCTURE",
+      "name": "EFFICIENT STRUCTURE",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -6123,7 +6123,7 @@
     {
       "id": "apl207",
       "number": 207,
-      "name": "207 GOOD MATERIALS",
+      "name": "GOOD MATERIALS",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -6142,7 +6142,7 @@
     {
       "id": "apl208",
       "number": 208,
-      "name": "208 GRADUAL STIFFENING",
+      "name": "GRADUAL STIFFENING",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -6163,7 +6163,7 @@
     {
       "id": "apl209",
       "number": 209,
-      "name": "209 ROOF LAYOUT",
+      "name": "ROOF LAYOUT",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -6185,7 +6185,7 @@
     {
       "id": "apl210",
       "number": 210,
-      "name": "210 FLOOR AND CEILING LAYOUT",
+      "name": "FLOOR AND CEILING LAYOUT",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -6212,7 +6212,7 @@
     {
       "id": "apl211",
       "number": 211,
-      "name": "211 THICKENING THE OUTER WALLS",
+      "name": "THICKENING THE OUTER WALLS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -6241,7 +6241,7 @@
     {
       "id": "apl212",
       "number": 212,
-      "name": "212 COLUMNS AT THE CORNERS",
+      "name": "COLUMNS AT THE CORNERS",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -6266,7 +6266,7 @@
     {
       "id": "apl213",
       "number": 213,
-      "name": "213 FINAL COLUMN DISTRIBUTION",
+      "name": "FINAL COLUMN DISTRIBUTION",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -6285,7 +6285,7 @@
     {
       "id": "apl214",
       "number": 214,
-      "name": "214 ROOT FOUNDATIONS",
+      "name": "ROOT FOUNDATIONS",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -6304,7 +6304,7 @@
     {
       "id": "apl215",
       "number": 215,
-      "name": "215 GROUND FLOOR SLAB",
+      "name": "GROUND FLOOR SLAB",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -6324,7 +6324,7 @@
     {
       "id": "apl216",
       "number": 216,
-      "name": "216 BOX COLUMNS",
+      "name": "BOX COLUMNS",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -6345,7 +6345,7 @@
     {
       "id": "apl217",
       "number": 217,
-      "name": "217 PERIMETER BEAMS",
+      "name": "PERIMETER BEAMS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -6365,7 +6365,7 @@
     {
       "id": "apl218",
       "number": 218,
-      "name": "218 WALL MEMBRANE",
+      "name": "WALL MEMBRANES",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -6411,7 +6411,7 @@
     {
       "id": "apl220",
       "number": 220,
-      "name": "220 ROOF VAULTS",
+      "name": "ROOF VAULTS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -6437,7 +6437,7 @@
     {
       "id": "apl221",
       "number": 221,
-      "name": "221 NATURAL DOORS AND WINDOWS",
+      "name": "NATURAL DOORS AND WINDOWS",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -6460,7 +6460,7 @@
     {
       "id": "apl222",
       "number": 222,
-      "name": "222 LOW SILL",
+      "name": "LOW SILL",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -6481,7 +6481,7 @@
     {
       "id": "apl223",
       "number": 223,
-      "name": "223 DEEP REVEALS",
+      "name": "DEEP REVEALS",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -6500,7 +6500,7 @@
     {
       "id": "apl224",
       "number": 224,
-      "name": "224 LOW DOORWAY",
+      "name": "LOW DOORWAY",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -6521,7 +6521,7 @@
     {
       "id": "apl225",
       "number": 225,
-      "name": "225 FRAMES AS THICKENED EDGES",
+      "name": "FRAMES AS THICKENED EDGES",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -6542,7 +6542,7 @@
     {
       "id": "apl226",
       "number": 226,
-      "name": "226 COLUMN PLACE",
+      "name": "COLUMN PLACE",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -6567,7 +6567,7 @@
     {
       "id": "apl227",
       "number": 227,
-      "name": "227 COLUMN CONNECTIONS",
+      "name": "COLUMN CONNECTION",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -6589,7 +6589,7 @@
     {
       "id": "apl228",
       "number": 228,
-      "name": "228 STAIR VAULT",
+      "name": "STAIR VAULT",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -6613,7 +6613,7 @@
     {
       "id": "apl229",
       "number": 229,
-      "name": "229 DUCT SPACE",
+      "name": "DUCT SPACE",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -6630,7 +6630,7 @@
     {
       "id": "apl230",
       "number": 230,
-      "name": "230 RADIANT HEAT",
+      "name": "RADIANT HEAT",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -6646,7 +6646,7 @@
     {
       "id": "apl231",
       "number": 231,
-      "name": "231 DORMER WINDOWS",
+      "name": "DORMER WINDOWS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -6673,7 +6673,7 @@
     {
       "id": "apl232",
       "number": 232,
-      "name": "232 ROOF CAPS",
+      "name": "ROOF CAPS",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -6690,7 +6690,7 @@
     {
       "id": "apl233",
       "number": 233,
-      "name": "233 FLOOR SURFACE",
+      "name": "FLOOR SURFACE",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -6709,7 +6709,7 @@
     {
       "id": "apl234",
       "number": 234,
-      "name": "234 LAPPED OUTSIDE WALLS",
+      "name": "LAPPED OUTSIDE WALLS",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -6723,7 +6723,7 @@
     {
       "id": "apl235",
       "number": 235,
-      "name": "235 SOFT INSIDE WALLS",
+      "name": "SOFT INSIDE WALLS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -6739,7 +6739,7 @@
     {
       "id": "apl236",
       "number": 236,
-      "name": "236 WINDOWS WHICH OPEN WIDE",
+      "name": "WINDOWS WHICH OPEN WIDE",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -6756,7 +6756,7 @@
     {
       "id": "apl237",
       "number": 237,
-      "name": "237 SOLID DOORS WITH GLASS",
+      "name": "SOLID DOORS WITH GLASS",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -6775,7 +6775,7 @@
     {
       "id": "apl238",
       "number": 238,
-      "name": "238 FILTERED LIGHT",
+      "name": "FILTERED LIGHT",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -6794,7 +6794,7 @@
     {
       "id": "apl239",
       "number": 239,
-      "name": "239 SMALL PANES",
+      "name": "SMALL PANES",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -6814,7 +6814,7 @@
     {
       "id": "apl240",
       "number": 240,
-      "name": "240 HALF-INCH TRIM",
+      "name": "HALF-INCH TRIM",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -6835,7 +6835,7 @@
     {
       "id": "apl241",
       "number": 241,
-      "name": "241 SEAT SPOTS",
+      "name": "SEAT SPOTS",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -6860,7 +6860,7 @@
     {
       "id": "apl242",
       "number": 242,
-      "name": "242 FRONT DOOR BENCH",
+      "name": "FRONT DOOR BENCH",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -6882,7 +6882,7 @@
     {
       "id": "apl243",
       "number": 243,
-      "name": "243 SITTING WALL",
+      "name": "SITTING WALL",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -6912,7 +6912,7 @@
     {
       "id": "apl244",
       "number": 244,
-      "name": "244 CANVAS ROOFS",
+      "name": "CANVAS ROOFS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -6936,7 +6936,7 @@
     {
       "id": "apl245",
       "number": 245,
-      "name": "245 RAISED FLOWERS",
+      "name": "RAISED FLOWERS",
       "asterisks": 1,
       "context": "",
       "problem": "",
@@ -6954,7 +6954,7 @@
     {
       "id": "apl246",
       "number": 246,
-      "name": "246 CLIMBING PLANTS",
+      "name": "CLIMBING PLANTS",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -6968,7 +6968,7 @@
     {
       "id": "apl247",
       "number": 247,
-      "name": "247 PAVING WITH CRACKS BETWEEN THE STONES",
+      "name": "PAVING WITH CRACKS BETWEEN THE STONES",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -6988,7 +6988,7 @@
     {
       "id": "apl248",
       "number": 248,
-      "name": "248 SOFT TILE AND BRICK",
+      "name": "SOFT TILE AND BRICK",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -7008,7 +7008,7 @@
     {
       "id": "apl249",
       "number": 249,
-      "name": "249 ORNAMENT",
+      "name": "ORNAMENT",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -7045,7 +7045,7 @@
     {
       "id": "apl250",
       "number": 250,
-      "name": "250 WARM COLORS",
+      "name": "WARM COLORS",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -7064,7 +7064,7 @@
     {
       "id": "apl251",
       "number": 251,
-      "name": "251 DIFFERENT CHAIRS",
+      "name": "DIFFERENT CHAIRS",
       "asterisks": 0,
       "context": "",
       "problem": "",
@@ -7081,7 +7081,7 @@
     {
       "id": "apl252",
       "number": 252,
-      "name": "252 POOLS OF LIGHT",
+      "name": "POOLS OF LIGHT",
       "asterisks": 2,
       "context": "",
       "problem": "",
@@ -7102,7 +7102,7 @@
     {
       "id": "apl253",
       "number": 253,
-      "name": "253 THINGS FROM YOUR LIFE",
+      "name": "THINGS FROM YOUR LIFE",
       "asterisks": 1,
       "context": "",
       "problem": "",
